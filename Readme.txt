@@ -1,5 +1,6 @@
 
 Add GitHub URL link
+https://chanel-ayria.github.io/assignment2/
 
 Website Structure 
 The website is organised into separate HTML pages so each page has its own purpose. 
