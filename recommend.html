@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="Chanel Ayria">
+	<meta name="description" content="Ivanhoe restaurant discovery and reservation platform">
+	<meta name="keywords" content="restaurants, reservation, dining, food, Ivanhoe">
+	<title>Recommend - Ivanhoe Restaurant Discovery Website</title>
+	<link href="css/style.css" rel="stylesheet">
+	<script src="js/script.js"></script>
+</head>
+
+<body>
+
+	<header>
+		<h1>Ivanhoe Restaurant Discovery Website</h1>
+	</header>
+
+	<nav>
+		<a href="index.html">Home</a>
+		<a href="restaurants.html">Restaurants</a>
+		<a href="recommend.html" class="current">Recommendations</a>
+		<a href="register.html">Register</a>
+		<a href="reservation.html">Reservation</a>
+	</nav>
+
+	<main>
+		<section>
+			<h2>Restaurant Recommendations</h2>
+
+			<p>
+				Use this form to find a suitable Ivanhoe restaurant based on your dining
+				preferences. Select your dietary preference, budget range and dining purpose,
+				then the website will recommend a restaurant.
+			</p>
+
+			<form id="recommendForm" method="post" action="reservation.html">
+				<fieldset>
+					<legend>Your Preferences</legend>
+
+					<p>
+						<label for="dietaryPreference">Dietary Preference:</label>
+						<select id="dietaryPreference" name="dietaryPreference">
+							<option value="">Please select</option>
+							<option value="none">None</option>
+							<option value="vegetarian">Vegetarian</option>
+							<option value="vegan">Vegan</option>
+							<option value="glutenFree">Gluten Free</option>
+							<option value="halal">Halal</option>
+						</select>
+					</p>
+
+					<p>
+						<label for="budgetRange">Budget Range:</label>
+						<select id="budgetRange" name="budgetRange">
+							<option value="">Please select</option>
+							<option value="low">$25 to $40 per person</option>
+							<option value="medium">$35 to $55 per person</option>
+							<option value="high">$35 to $60 per person</option>
+						</select>
+					</p>
+
+					<p>
+						<label for="diningPurpose">Dining Purpose:</label>
+						<select id="diningPurpose" name="diningPurpose">
+							<option value="">Please select</option>
+							<option value="family">Family</option>
+							<option value="date">Date</option>
+							<option value="business">Business</option>
+							<option value="group">Group</option>
+						</select>
+					</p>
+
+					<p>
+						<input type="button" id="recommendButton" value="Show Recommendation">
+						<input type="reset" value="Reset">
+					</p>
+				</fieldset>
+			</form>
+		</section>
+
+		<section id="recommendationResult">
+			<h3>Recommended Restaurant</h3>
+
+			<p id="recommendationMessage">
+				Your recommended restaurant will appear here after you complete the form.
+			</p>
+
+			<form id="reservationChoiceForm" method="post" action="reservation.html">
+				<fieldset>
+					<legend>Reservation Choice</legend>
+
+					<p>
+						<label for="recommendedRestaurant">Select Recommended Restaurant:</label>
+						<select id="recommendedRestaurant" name="recommendedRestaurant">
+							<option value="">No restaurant selected yet</option>
+							<option value="Thai Lantern">Thai Lantern</option>
+							<option value="Barr'd">Barr'd</option>
+							<option value="Cafe Saffron">Cafe Saffron</option>
+							<option value="Dama Rose">Dama Rose</option>
+							<option value="Joia Cucina">Joia Cucina</option>
+							<option value="ISSHO Japanese">ISSHO Japanese</option>
+						</select>
+					</p>
+
+					<p>
+						<input type="button" id="reservationButton" value="Continue to Reservation">
+					</p>
+				</fieldset>
+			</form>
+		</section>
+	</main>
+
+	<footer>
+		<p>&copy; 2026 Ivanhoe Restaurant Discovery Website by Chanel Ayria 106140889</p>
+	</footer>
+
+</body>
+</html>

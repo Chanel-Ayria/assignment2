@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="Chanel Ayria">
+	<meta name="description" content="Ivanhoe restaurant discovery and reservation platform">
+	<meta name="keywords" content="restaurants, reservation, dining, food, Ivanhoe">
+	<title>Reservation - Ivanhoe Restaurant Discovery Website</title>
+	<link href="css/style.css" rel="stylesheet">
+	<script src="js/script.js"></script>
+</head>
+
+<body>
+
+	<header>
+		<h1>Ivanhoe Restaurant Discovery Website</h1>
+	</header>
+
+	<nav>
+		<a href="index.html">Home</a>
+		<a href="restaurants.html">Restaurants</a>
+		<a href="recommend.html">Recommendations</a>
+		<a href="register.html">Register</a>
+		<a href="reservation.html" class="current">Reservation</a>
+	</nav>
+
+	<main>
+		<section>
+			<h2>Reservation</h2>
+
+			<p>
+				Use this form to make a restaurant reservation. You can choose a restaurant,
+				enter your booking details and select a deposit payment method.
+			</p>
+
+			<form id="reservationForm" method="post" action="http://mercury.swin.edu.au/it000000/cos10005/regtest.php">
+				<fieldset>
+					<legend>Customer Details</legend>
+
+					<p>
+						<label for="fullName">Full Name:</label>
+						<input type="text" id="fullName" name="fullName">
+					</p>
+
+					<p>
+						<label for="reservationEmail">Email Address:</label>
+						<input type="text" id="reservationEmail" name="reservationEmail">
+					</p>
+
+					<p>
+						<label for="reservationPhone">Phone Number:</label>
+						<input type="text" id="reservationPhone" name="reservationPhone">
+					</p>
+				</fieldset>
+
+				<fieldset>
+					<legend>Reservation Details</legend>
+
+					<p>
+						<label for="restaurantSelection">Restaurant Selection:</label>
+						<select id="restaurantSelection" name="restaurantSelection">
+							<option value="">Please select</option>
+							<option value="Thai Lantern">Thai Lantern</option>
+							<option value="Barr'd">Barr'd</option>
+							<option value="Cafe Saffron">Cafe Saffron</option>
+							<option value="Dama Rose">Dama Rose</option>
+							<option value="Joia Cucina">Joia Cucina</option>
+							<option value="ISSHO Japanese">ISSHO Japanese</option>
+						</select>
+					</p>
+
+					<p>
+						<label for="reservationDate">Reservation Date:</label>
+						<input type="date" id="reservationDate" name="reservationDate">
+					</p>
+
+					<p>
+						<label for="reservationTime">Reservation Time:</label>
+						<input type="time" id="reservationTime" name="reservationTime">
+					</p>
+
+					<p>
+						<label for="numberOfPeople">Number of People:</label>
+						<input type="number" id="numberOfPeople" name="numberOfPeople" min="1" step="1" value="1">
+					</p>
+
+					<p>
+						<label for="specialRequests">Special Requests:</label><br>
+						<textarea id="specialRequests" name="specialRequests" rows="4" cols="40"></textarea>
+					</p>
+
+					<p>
+						<label for="depositAmount">Deposit Amount:</label>
+						<input type="text" id="depositAmount" name="depositAmount" value="">
+					</p>
+				</fieldset>
+
+				<fieldset>
+					<legend>Deposit Method</legend>
+
+					<p>
+						<input type="radio" id="voucherMethod" name="depositMethod" value="voucher">
+						<label for="voucherMethod">Voucher</label>
+
+						<input type="radio" id="onlineMethod" name="depositMethod" value="online">
+						<label for="onlineMethod">Online Payment</label>
+					</p>
+
+					<section id="voucherSection">
+						<h3>Voucher Details</h3>
+
+						<p>
+							<label for="voucherCode">Voucher Code:</label>
+							<input type="text" id="voucherCode" name="voucherCode">
+						</p>
+					</section>
+
+					<section id="onlinePaymentSection">
+						<h3>Online Payment Details</h3>
+
+						<p>
+							<label for="creditCardNumber">Credit Card Number:</label>
+							<input type="text" id="creditCardNumber" name="creditCardNumber">
+						</p>
+					</section>
+				</fieldset>
+
+				<fieldset>
+					<legend>Billing Details</legend>
+
+					<p>
+						<input type="checkbox" id="sameAsEmail" name="sameAsEmail" value="yes">
+						<label for="sameAsEmail">Same as email address</label>
+					</p>
+
+					<p>
+						<label for="billingEmail">Billing Email Address:</label>
+						<input type="text" id="billingEmail" name="billingEmail">
+					</p>
+				</fieldset>
+
+				<p id="reservationError"></p>
+
+				<p>
+					<input type="submit" value="Submit Reservation">
+					<input type="reset" value="Reset">
+				</p>
+			</form>
+		</section>
+	</main>
+
+	<footer>
+		<p>&copy; 2026 Ivanhoe Restaurant Discovery Website by Chanel Ayria 106140889</p>
+	</footer>
+
+</body>
+</html>

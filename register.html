@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="Chanel Ayria">
+	<meta name="description" content="Ivanhoe restaurant discovery and reservation platform">
+	<meta name="keywords" content="restaurants, reservation, dining, food, Ivanhoe">
+	<title>Register - Ivanhoe Restaurant Discovery Website</title>
+	<link href="css/style.css" rel="stylesheet">
+	<script src="js/script.js"></script>
+</head>
+
+<body>
+
+	<header>
+		<h1>Ivanhoe Restaurant Discovery Website</h1>
+	</header>
+
+	<nav>
+		<a href="index.html">Home</a>
+		<a href="restaurants.html">Restaurants</a>
+		<a href="recommend.html">Recommendations</a>
+		<a href="register.html" class="current">Register</a>
+		<a href="reservation.html">Reservation</a>
+	</nav>
+
+	<main>
+		<section>
+			<h2>Register</h2>
+
+			<p>
+				Create an account for the Ivanhoe Restaurant Discovery Website. This form collects
+				basic user details and dining preferences.
+			</p>
+
+			<form id="registerForm" method="post" action="">
+				<fieldset>
+					<legend>Account Details</legend>
+
+					<p>
+						<label for="username">Username:</label>
+						<input type="text" id="username" name="username">
+					</p>
+
+					<p>
+						<label for="email">Email Address:</label>
+						<input type="text" id="email" name="email">
+					</p>
+
+					<p>
+						<label for="phone">Phone Number:</label>
+						<input type="text" id="phone" name="phone">
+					</p>
+
+					<p>
+						<label for="password">Password:</label>
+						<input type="password" id="password" name="password">
+					</p>
+
+					<p>
+						<label for="confirmPassword">Confirm Password:</label>
+						<input type="password" id="confirmPassword" name="confirmPassword">
+					</p>
+				</fieldset>
+
+				<fieldset>
+					<legend>Personal Details</legend>
+
+					<p>Gender:</p>
+
+					<p>
+						<input type="radio" id="male" name="gender" value="male">
+						<label for="male">Male</label>
+
+						<input type="radio" id="female" name="gender" value="female">
+						<label for="female">Female</label>
+
+						<input type="radio" id="other" name="gender" value="other">
+						<label for="other">Other</label>
+					</p>
+
+					<p>Dietary Preferences:</p>
+
+					<p>
+						<input type="checkbox" id="vegetarian" name="vegetarian" value="vegetarian">
+						<label for="vegetarian">Vegetarian</label>
+
+						<input type="checkbox" id="vegan" name="vegan" value="vegan">
+						<label for="vegan">Vegan</label>
+
+						<input type="checkbox" id="glutenFree" name="glutenFree" value="glutenFree">
+						<label for="glutenFree">Gluten Free</label>
+
+						<input type="checkbox" id="halal" name="halal" value="halal">
+						<label for="halal">Halal</label>
+
+						<input type="checkbox" id="noPreference" name="noPreference" value="none">
+						<label for="noPreference">No Preference</label>
+					</p>
+
+					<p>
+						<label for="country">Country/Region:</label>
+						<select id="country" name="country">
+							<option value="">Please select</option>
+							<option value="Australia">Australia</option>
+							<option value="New Zealand">New Zealand</option>
+							<option value="United Kingdom">United Kingdom</option>
+							<option value="United States">United States</option>
+							<option value="Other">Other</option>
+						</select>
+					</p>
+				</fieldset>
+
+				<p id="registerError"></p>
+
+				<p>
+					<input type="submit" value="Register">
+					<input type="reset" value="Reset">
+				</p>
+			</form>
+		</section>
+	</main>
+
+	<footer>
+		<p>&copy; 2026 Ivanhoe Restaurant Discovery Website by Chanel Ayria 106140889</p>
+	</footer>
+
+</body>	
+</html>
